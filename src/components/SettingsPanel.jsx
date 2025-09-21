@@ -54,7 +54,7 @@ function SettingsPanel({ settings, onSettingsChange, onStart, onReset }) {
                     : 'border border-slate-200 bg-slate-100 text-slate-900 hover:bg-slate-200'
                 }`}
               >
-                Minta betöltése
+                Minta betölt
               </button>
             </div>
             <textarea

@@ -20,13 +20,13 @@ npm run preview  # buildelt verzió gyors ellenőrzése
 A fejlesztői szerver futtatásakor teljes képernyőre váltva kapod a telepromptert. Az iPad eléréséhez a számítógép IP-címét add meg a böngészőben (`http://<IP>:5173`).
 
 ## Deploy GitHub Pages-re
-1. Inicializáld a Git repót, majd pushold GitHubra a `fodor99/teleprompt` tárolóba:
+1. Inicializáld a Git repót, majd pushold GitHubra a `fodor99/teleprompter` tárolóba:
    ```bash
 git init
 git add .
 git commit -m "Init teleprompter"
 git branch -M main
-git remote add origin git@github.com:fodor99/teleprompt.git
+git remote add origin git@github.com:fodor99/teleprompter.git
 git push -u origin main
 ```
 2. Egyszeri parancs a `gh-pages` branch létrehozásához és feltöltéséhez:
@@ -34,7 +34,7 @@ git push -u origin main
 npm run deploy
 ```
    Ez felépíti a projektet és feltolja a `dist` tartalmát a `gh-pages` branchre.
-3. A GitHub tárolóban a **Settings → Pages** menüpontban állítsd be a forrást `gh-pages` branchre (root). Pár perc után a teleprompter elérhetővé válik a `https://fodor99.github.io/teleprompt/` címen.
+3. A GitHub tárolóban a **Settings → Pages** menüpontban állítsd be a forrást `gh-pages` branchre (root). Pár perc után a teleprompter elérhetővé válik a `https://fodor99.github.io/teleprompter/` címen.
 
 ## Tailwind CSS 4
 A projekt a Tailwind CSS 4 preview verzióját használja az `@tailwindcss/vite` pluginnel. A Tailwind osztályok a `src` könyvtárban és az `index.html`-ben lévő elemekre lesznek alkalmazva.

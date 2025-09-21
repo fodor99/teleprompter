@@ -89,7 +89,7 @@ function TeleprompterView({ settings, onBack }) {
         className={`group absolute right-6 top-6 z-10 inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold shadow-lg shadow-black/20 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 ${styles.button}`}
       >
         <span className="text-lg leading-none">↩</span>
-        Beállítások
+        Beállítás
       </button>
 
       <div ref={containerRef} className="flex-1 overflow-hidden">
